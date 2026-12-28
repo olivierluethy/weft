@@ -9,7 +9,7 @@
 Nested pages · block editor · real-time collaboration · version history · graph view — all on your machine, in one command.
 
 <p>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+  <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
   <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
   <img alt="Fastify" src="https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white">
@@ -129,8 +129,8 @@ source of truth for every colour, type and spacing decision.
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
